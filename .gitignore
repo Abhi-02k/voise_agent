@@ -1,0 +1,9 @@
+venv/
+venv313/
+test_venv/
+.gradio/
+data/
+*.npy
+*.h5
+__pycache__/
+*.pyc
